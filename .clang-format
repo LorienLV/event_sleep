@@ -1,0 +1,48 @@
+BasedOnStyle: Google
+AlignArrayOfStructures: Right
+AlignConsecutiveAssignments: None
+AlignConsecutiveDeclarations: None
+AlignConsecutiveMacros: None
+IndentWidth: 4
+BinPackParameters: false
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterCaseLabel: false
+  AfterClass: false
+  AfterControlStatement: Never
+  AfterEnum: false
+  AfterFunction: false
+  AfterNamespace: false
+  AfterObjCDeclaration: false
+  AfterStruct: false
+  AfterUnion: false
+  AfterExternBlock: false
+  BeforeCatch: true
+  BeforeElse: true
+  BeforeLambdaBody: false
+  BeforeWhile: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
+Cpp11BracedListStyle: true
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLambdasOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+IndentPPDirectives: BeforeHash
+IndentAccessModifiers: false
+AccessModifierOffset: -4
+AllowAllParametersOfDeclarationOnNextLine: false
+BinPackArguments: false
+KeepEmptyLinesAtTheStartOfBlocks: true
+IncludeBlocks: Regroup
+ColumnLimit: 90
+ReferenceAlignment: Right
+PointerAlignment: Right
+# DerivePointerAlignment: true
+SpaceAfterCStyleCast: false
+# PenaltyBreakAssignment: 1000
+# PenaltyBreakComment: 0
+# PenaltyExcessCharacter: 5
+# PenaltyBreakBeforeFirstCallParameter: 1000
+# PenaltyBreakFirstLessLess: 1000
+# PenaltyBreakOpenParenthesis: 1000
